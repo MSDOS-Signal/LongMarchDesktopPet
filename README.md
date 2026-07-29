@@ -95,7 +95,7 @@ python desktop_pet.py
 
 ## 项目结构
 
-`
+
 codex_ui/
 ├── desktop_pet.py          # 主程序
 ├── pet_frames/             # 精灵帧图片（含 meta.json）
@@ -120,7 +120,7 @@ codex_ui/
 ├── LongMarchPet.spec        # PyInstaller 打包配置
 ├── run_pet.bat             # 一键启动脚本
 └── README.md               # 本文件
-`
+
 
 ---
 
