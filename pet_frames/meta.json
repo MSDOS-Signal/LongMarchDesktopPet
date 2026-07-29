@@ -1,0 +1,344 @@
+{
+  "rows": [
+    [
+      {
+        "file": "anim00_frame00.png",
+        "w": 89,
+        "h": 116
+      },
+      {
+        "file": "anim00_frame01.png",
+        "w": 91,
+        "h": 116
+      },
+      {
+        "file": "anim00_frame02.png",
+        "w": 91,
+        "h": 115
+      },
+      {
+        "file": "anim00_frame03.png",
+        "w": 90,
+        "h": 115
+      },
+      {
+        "file": "anim00_frame04.png",
+        "w": 91,
+        "h": 115
+      }
+    ],
+    [
+      {
+        "file": "anim01_frame00.png",
+        "w": 95,
+        "h": 100
+      },
+      {
+        "file": "anim01_frame01.png",
+        "w": 92,
+        "h": 100
+      },
+      {
+        "file": "anim01_frame02.png",
+        "w": 94,
+        "h": 99
+      },
+      {
+        "file": "anim01_frame03.png",
+        "w": 90,
+        "h": 100
+      },
+      {
+        "file": "anim01_frame04.png",
+        "w": 97,
+        "h": 97
+      },
+      {
+        "file": "anim01_frame05.png",
+        "w": 99,
+        "h": 97
+      },
+      {
+        "file": "anim01_frame06.png",
+        "w": 99,
+        "h": 98
+      },
+      {
+        "file": "anim01_frame07.png",
+        "w": 98,
+        "h": 97
+      }
+    ],
+    [
+      {
+        "file": "anim02_frame00.png",
+        "w": 103,
+        "h": 98
+      },
+      {
+        "file": "anim02_frame01.png",
+        "w": 102,
+        "h": 98
+      },
+      {
+        "file": "anim02_frame02.png",
+        "w": 100,
+        "h": 98
+      },
+      {
+        "file": "anim02_frame03.png",
+        "w": 99,
+        "h": 99
+      },
+      {
+        "file": "anim02_frame04.png",
+        "w": 100,
+        "h": 99
+      },
+      {
+        "file": "anim02_frame05.png",
+        "w": 101,
+        "h": 99
+      },
+      {
+        "file": "anim02_frame06.png",
+        "w": 101,
+        "h": 99
+      },
+      {
+        "file": "anim02_frame07.png",
+        "w": 100,
+        "h": 96
+      }
+    ],
+    [
+      {
+        "file": "anim03_frame00.png",
+        "w": 91,
+        "h": 105
+      },
+      {
+        "file": "anim03_frame01.png",
+        "w": 92,
+        "h": 105
+      },
+      {
+        "file": "anim03_frame02.png",
+        "w": 91,
+        "h": 104
+      },
+      {
+        "file": "anim03_frame03.png",
+        "w": 92,
+        "h": 103
+      },
+      {
+        "file": "anim03_frame04.png",
+        "w": 92,
+        "h": 100
+      },
+      {
+        "file": "anim03_frame05.png",
+        "w": 94,
+        "h": 105
+      }
+    ],
+    [
+      {
+        "file": "anim04_frame00.png",
+        "w": 97,
+        "h": 98
+      },
+      {
+        "file": "anim04_frame01.png",
+        "w": 97,
+        "h": 98
+      },
+      {
+        "file": "anim04_frame02.png",
+        "w": 125,
+        "h": 98
+      },
+      {
+        "file": "anim04_frame03.png",
+        "w": 92,
+        "h": 98
+      },
+      {
+        "file": "anim04_frame04.png",
+        "w": 105,
+        "h": 99
+      },
+      {
+        "file": "anim04_frame05.png",
+        "w": 103,
+        "h": 99
+      },
+      {
+        "file": "anim04_frame06.png",
+        "w": 88,
+        "h": 99
+      }
+    ],
+    [
+      {
+        "file": "anim05_frame00.png",
+        "w": 91,
+        "h": 99
+      },
+      {
+        "file": "anim05_frame01.png",
+        "w": 92,
+        "h": 99
+      },
+      {
+        "file": "anim05_frame02.png",
+        "w": 106,
+        "h": 100
+      },
+      {
+        "file": "anim05_frame03.png",
+        "w": 93,
+        "h": 100
+      },
+      {
+        "file": "anim05_frame04.png",
+        "w": 94,
+        "h": 100
+      },
+      {
+        "file": "anim05_frame05.png",
+        "w": 91,
+        "h": 102
+      },
+      {
+        "file": "anim05_frame06.png",
+        "w": 98,
+        "h": 100
+      }
+    ],
+    [
+      {
+        "file": "anim06_frame00.png",
+        "w": 99,
+        "h": 100
+      },
+      {
+        "file": "anim06_frame01.png",
+        "w": 103,
+        "h": 100
+      },
+      {
+        "file": "anim06_frame02.png",
+        "w": 105,
+        "h": 100
+      },
+      {
+        "file": "anim06_frame03.png",
+        "w": 95,
+        "h": 100
+      },
+      {
+        "file": "anim06_frame04.png",
+        "w": 98,
+        "h": 104
+      }
+    ],
+    [
+      {
+        "file": "anim07_frame00.png",
+        "w": 95,
+        "h": 99
+      },
+      {
+        "file": "anim07_frame01.png",
+        "w": 93,
+        "h": 99
+      },
+      {
+        "file": "anim07_frame02.png",
+        "w": 96,
+        "h": 98
+      },
+      {
+        "file": "anim07_frame03.png",
+        "w": 93,
+        "h": 98
+      },
+      {
+        "file": "anim07_frame04.png",
+        "w": 94,
+        "h": 98
+      },
+      {
+        "file": "anim07_frame05.png",
+        "w": 108,
+        "h": 76
+      },
+      {
+        "file": "anim07_frame06.png",
+        "w": 91,
+        "h": 98
+      },
+      {
+        "file": "anim07_frame07.png",
+        "w": 89,
+        "h": 88
+      }
+    ],
+    [
+      {
+        "file": "anim08_frame00.png",
+        "w": 107,
+        "h": 121
+      },
+      {
+        "file": "anim08_frame01.png",
+        "w": 95,
+        "h": 112
+      },
+      {
+        "file": "anim08_frame02.png",
+        "w": 95,
+        "h": 107
+      },
+      {
+        "file": "anim08_frame03.png",
+        "w": 99,
+        "h": 107
+      },
+      {
+        "file": "anim08_frame04.png",
+        "w": 115,
+        "h": 95
+      },
+      {
+        "file": "anim08_frame05.png",
+        "w": 103,
+        "h": 103
+      },
+      {
+        "file": "anim08_frame06.png",
+        "w": 77,
+        "h": 108
+      },
+      {
+        "file": "anim08_frame07.png",
+        "w": 90,
+        "h": 104
+      }
+    ],
+    [
+      {
+        "file": "anim09_frame00.png",
+        "w": 90,
+        "h": 115
+      },
+      {
+        "file": "anim09_frame01.png",
+        "w": 104,
+        "h": 117
+      }
+    ]
+  ]
+}
